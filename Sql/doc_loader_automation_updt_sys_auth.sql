@@ -1,0 +1,15 @@
+create table if not exists doc_loader_automation_updt_sys_auth(
+doc_loader_console_id Integer not null,
+doc_loader_console_owner varchar(255) null,
+active_account char null,
+doc_loader_console_type_id Integer null,
+doc_loader_console_type varchar(255) null,
+doc_loader_console_status varchar(255) null,
+doc_loader_console_description Integer null,
+authorizer_count Integer null,
+auth_country varchar(255) null,
+auth_region_code Integer null,
+exceptions varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint doc_loader_automation_updt_sys_auth_pk primary key(doc_loader_console_id));
